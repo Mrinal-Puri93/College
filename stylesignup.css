@@ -1,0 +1,61 @@
+*{
+  text-decoration: none;
+}
+.navbar{ 
+  background: aquamarine; font-family: calibri; padding-left: 15px; padding-right: 15px;
+}
+.navdiv{
+  display: flex; align-items: center; justify-content: space-between;
+}
+.logo a{
+  font-size: 60px; font-weight: 1000; color:violet;
+}
+li{
+  list-style: none; display: inline-block;
+}
+li a{
+  color: black; font-size: 35px; font-weight: bold; margin-right:45px;
+}
+
+body{
+    background-image: radial-gradient(#C6FFDD,#FBD786)
+}
+div{
+    display: flex;
+  justify-content: center; 
+}
+label{
+    padding-right:30%;padding-left:-10%
+}
+button{
+     display: flex;
+  justify-content: center;
+  margin-right:auto;
+  margin-left:auto;
+  background-color:aquamarine;
+  color:black;
+  height:70px;
+  width:200px;
+  padding-right:10px;
+  border-radius:19%
+  
+}
+
+.input-box1{
+    height: 30px;
+    width: 100px;
+    padding:20px;
+    
+}
+.input-box2{
+    height: 30px;
+    width: 100px;
+    padding:20px
+
+}
+.input-box3{
+    height: 30px;
+    width: 100px;
+    padding:20px
+
+}

@@ -1,0 +1,29 @@
+*{
+  text-decoration: none;
+}
+.navbar{ 
+  background: rgb(23, 201, 56); font-family: calibri; padding-left: 15px; padding-right: 15px;
+}
+.navdiv{
+  display: flex; align-items: center; justify-content: space-between;
+}
+.logo a{
+  font-size: 60px; font-weight: 1000; color:rgb(12, 2, 11);
+}
+li{
+  list-style: none; display: inline-block;
+}
+li a{
+  color: black; font-size: 35px; font-weight: bold; margin-right:45px;
+}
+button{
+  background-color:bisque; font-size:22px; font-weight: bold; margin-right:40px;padding: 10px;border-radius:35%;
+}
+h1{
+  color:blue;
+  display: flex;
+  justify-content: center;
+}
+body{
+    background-image: radial-gradient(#C6FFDD,#FBD786)
+}
